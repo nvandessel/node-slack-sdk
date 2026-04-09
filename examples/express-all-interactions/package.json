@@ -12,9 +12,9 @@
   "dependencies": {
     "@slack/interactive-messages": "^1.1.1",
     "@slack/web-api": "^5.0.0",
-    "axios": "^0.18.0",
-    "body-parser": "^1.18.2",
+    "axios": "^1.15.0",
+    "body-parser": "^2.2.2",
     "dotenv": "^5.0.1",
-    "express": "^4.16.3"
+    "express": "^5.2.1"
   }
 }

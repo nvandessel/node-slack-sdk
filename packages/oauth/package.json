@@ -39,7 +39,7 @@
     "@slack/web-api": "^5.7.0",
     "@types/jsonwebtoken": "^8.3.7",
     "@types/node": ">=6.0.0",
-    "jsonwebtoken": "^8.5.1",
+    "jsonwebtoken": "^9.0.3",
     "lodash.isstring": "^4.0.1"
   },
   "devDependencies": {

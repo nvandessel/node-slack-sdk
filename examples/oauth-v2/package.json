@@ -11,9 +11,9 @@
   "repository": "slackapi/node-slack-sdk",
   "dependencies": {
     "@slack/events-api": "^2.3.2",
-    "@slack/oauth": "^1.0.0",
-    "@slack/web-api": "^5.8.0",
-    "express": "^4.17.1",
+    "@slack/oauth": "^3.0.5",
+    "@slack/web-api": "^7.15.0",
+    "express": "^4.22.1",
     "keyv": "^4.0.0"
   }
 }
